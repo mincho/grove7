@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Grove7</title>
+    <meta name="description" content="Grove7 — a software foundry.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sonsie+One&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg: #0d0d0f;
+            --fg: #f4f1ea;
+            --muted: #8a8780;
+        }
+
+        * { box-sizing: border-box; }
+
+        html, body { height: 100%; }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--fg);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+            -webkit-font-smoothing: antialiased;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .wordmark {
+            font-family: "Sonsie One", cursive;
+            font-size: clamp(3.25rem, 15vw, 9rem);
+            line-height: 1;
+            margin: 0;
+            letter-spacing: 0.01em;
+        }
+
+        .tagline {
+            margin: 1.5rem 0 0;
+            font-size: 0.8125rem;
+            font-weight: 500;
+            letter-spacing: 0.28em;
+            text-transform: uppercase;
+            color: var(--muted);
+        }
+
+        .footer {
+            position: fixed;
+            bottom: 1.5rem;
+            left: 0;
+            right: 0;
+            font-size: 0.75rem;
+            letter-spacing: 0.04em;
+            color: var(--muted);
+        }
+    </style>
+</head>
+<body>
+    <h1 class="wordmark">Grove7</h1>
+    <p class="tagline">Software Foundry</p>
+
+    <div class="footer">© 2026 Grove7 LLC</div>
+</body>
+</html>
